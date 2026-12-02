@@ -1,6 +1,6 @@
 hey, i'm shihab 👋
 
-i build ai agents. final year data science at mcgill / centralesupélec.
+i build production ai agents / systems. final year data science at mcgill / centralesupélec.
 
 where i've worked at:  alstom (applied ai swe intern); wealor (yc p26) (founding ai engineer intern); verdalyze (co-founder, ai for m&a firms); mcgill (agentic ai research); mycom (data scientist intern); thales (automation engineer intern)
 
