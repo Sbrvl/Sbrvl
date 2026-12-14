@@ -17,7 +17,8 @@ i build ai agents. final year data science at mcgill / centralesupélec.
 - origination platform scoring 15k+ uk companies on sell-side signals
 - agents generating cims with cited, cross-checked figures; automated comps
 - firm memory: rag over a firm's past deliverables
-- ai sales call agent + outreach engine for dormant client databases
+- outreach engine: cold outreach, dormant client databases, follow-ups
+- ai sales-call copilot: live assist during calls + an arena to practice objections
 - 10 client firms, 15+ hours saved per firm each week
 
 ### mcgill · ai research
