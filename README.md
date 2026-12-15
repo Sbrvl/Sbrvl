@@ -32,6 +32,6 @@ most of my work is in private repos. happy to walk through it.
 
 looking for summer 2027 internships and 2027 roles in fde / applied ai / ml eng. london, zurich, montreal, toronto.
 
-[linkedin](https://www.linkedin.com/in/berel-shihab-9a147b287/)
+[linkedin](https://www.linkedin.com/in/shihabberel)
 
 [![stack](https://skillicons.dev/icons?i=python,ts,pytorch,fastapi,nextjs,postgres,docker,aws,gcp,azure)](https://skillicons.dev)
